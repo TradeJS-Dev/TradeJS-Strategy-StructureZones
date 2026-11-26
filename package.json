@@ -1,6 +1,6 @@
 {
   "name": "@tradejs/strategy-structure-zones",
-  "version": "3.0.7",
+  "version": "3.0.8",
   "description": "StructureZones groups recent highs and lows into price zones.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
