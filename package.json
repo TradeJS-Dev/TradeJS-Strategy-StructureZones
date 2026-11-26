@@ -1,7 +1,7 @@
 {
   "name": "@tradejs/strategy-structure-zones",
   "version": "3.0.7",
-  "description": "Pivot-derived structure-zone strategy trading reactions and transition breakouts with acceptance, bias, and zone-risk controls for TradeJS.",
+  "description": "StructureZones groups recent highs and lows into price zones.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
   "engines": {

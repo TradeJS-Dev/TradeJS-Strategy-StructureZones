@@ -1,6 +1,9 @@
 # @tradejs/strategy-structure-zones
 
-TradeJS strategy plugin providing `StructureZones`.
+StructureZones groups recent highs and lows into price zones. It looks for a
+bounce from a zone or a break through it.
+
+[See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/structure-zones).
 
 ## Strategy overview
 
